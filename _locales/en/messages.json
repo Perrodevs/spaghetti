@@ -1,0 +1,14 @@
+{
+  "desc": {
+    "message": "Drop a black hole on any page. It eats it word by word, then gives it back untouched."
+  },
+  "title": {
+    "message": "Drop a black hole"
+  },
+  "blocked": {
+    "message": "Chrome doesn't allow extensions on this page. Try another one."
+  },
+  "hint": {
+    "message": "Drag the hole. Press Esc to stop."
+  }
+}
