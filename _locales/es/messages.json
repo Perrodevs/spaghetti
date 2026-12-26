@@ -1,0 +1,14 @@
+{
+  "desc": {
+    "message": "Suelta un agujero negro en cualquier página. Se la come palabra por palabra y luego la devuelve intacta."
+  },
+  "title": {
+    "message": "Soltar un agujero negro"
+  },
+  "blocked": {
+    "message": "Chrome no permite extensiones en esta página. Prueba en otra."
+  },
+  "hint": {
+    "message": "Arrastra el agujero. Esc para salir."
+  }
+}
